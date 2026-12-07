@@ -30,14 +30,14 @@ A space where ideas become projects through software, electronics, robotics, aut
 
 ## Technology Ecosystem
 
-<details open>
+<details>
 <summary><h3>01. Robotics</h3></summary>
 
 Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS 2, native tools for Linux and Windows, and isolated packages in virtual machine environments.
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
 
-<details open>
+<details>
 <summary><h4>Desktop Applications</h4></summary>
 
 | Tool | Function | Environment | Version | Repository |
@@ -52,7 +52,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 
 </details>
 
-<details open>
+<details>
 <summary><h4>A. ROS 1</h4></summary>
 
 ##### SCRIPTS
@@ -74,11 +74,11 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 | Package | Description | Package / Environment | Version | Repository |
 | :--- | :--- | :--- | :--- | :--- |
 | `vsion_a.py` | *(Description pending)* | `mi_paquete_ros1` · `VM` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS1_2_V1) |
-| *Example* | *(Example pending)* | *`mi_paquete_ros1` · `VM`* | *`v1.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_2_V1)* |
+| *Example* | *(Example pending)* | *`mi_paquete_ros1` · `VM`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_2_V1)* |
 
 </details>
 
-<details open>
+<details>
 <summary><h4>B. ROS 2</h4></summary>
 
 | Component | Description | Package / Environment | Version | Repository |
