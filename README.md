@@ -1,60 +1,71 @@
 <p align="center">
-  <img src="assets/portada.jpeg" width="100%" alt="Zavomeda Technology Ecosystem">
+  <img src="assets/portada.jpeg" width="100%" alt="Ecosistema Tecnológico Zavomeda">
 </p>
 
 <h1 align="center">ZAVOMEDA</h1>
 
 <p align="center">
-  <strong>INDEPENDENT TECHNOLOGY ECOSYSTEM</strong><br>
-  <sub>Engineering · Software · Robotics · Automation · Innovation</sub>
+  <strong>ECOSISTEMA TECNOLÓGICO INDEPENDIENTE</strong><br>
+  <sub>Ingeniería · Software · Robótica · Automatización · Innovación</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/Zavomeda?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-090d0b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=111815&color=16a34a" alt="Repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositorios-090d0b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=111815&color=16a34a" alt="Repositorios">
   </a>
-  <a href="#technology-ecosystem">
-    <img src="https://img.shields.io/badge/Technologies-07_Ecosystems-090d0b?style=for-the-badge&labelColor=111815&color=22c55e" alt="Technologies">
+  <a href="#ecosistema-tecnológico">
+    <img src="https://img.shields.io/badge/Tecnologías-07_Ecosistemas-090d0b?style=for-the-badge&labelColor=111815&color=22c55e" alt="Tecnologías">
   </a>
 </p>
 
 ---
 
-## About Zavomeda
+## Acerca de Zavomeda
 
-**Zavomeda** is an independent technology ecosystem focused on research, engineering, and the development of technological solutions.
+**Zavomeda** es un ecosistema tecnológico independiente enfocado en la investigación, la ingeniería y el desarrollo de soluciones tecnológicas.
 
-A space where ideas become projects through software, electronics, robotics, automation, and innovation.
+Un espacio donde las ideas se convierten en proyectos mediante software, electrónica, robótica, automatización e innovación.
 
 ---
 
-## Technology Ecosystem
-<details>
-<summary><h3>01. SOFTWARE </h3></summary>
+## Ecosistema Tecnológico
 
-native tools for Linux and Windows
+<details>
+<summary><h3>01. SOFTWARE</h3></summary>
+
+Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones que abarcan más de un ecosistema o sirven como base transversal del proyecto se centralizan en esta sección.
+
+| Herramienta | Función | Entorno | Versión | Repositorio |
+| :--- | :--- | :--- | :--- | :--- |
+| `PyLanz` | Lanzador para ejecutar y gestionar aplicaciones de forma nativa. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_PYLANZ_V1) |
+| *Ejemplo* | *Inicio rápido de herramientas y scripts locales desde un punto centralizado.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PYLANZ_V1)* |
+
+| Herramienta | Función | Entorno | Versión | Repositorio |
+| :--- | :--- | :--- | :--- | :--- |
+| `PaintNode` (`P_N`) | Utilidad transversal para graficar, organizar y documentar nodos, flujos y tópicos con notas técnicas. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_PAINT_NODE_V1) |
+| *Ejemplo* | *Diagrama de flujo `/camera` -> `/detector` con documentación técnica asociada.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PAINT_NODE_V1)* |
 
 </details>
 
 <details>
-<summary><h3>02. ROBOTICS</h3></summary>
+<summary><h3>02. ROBÓTICA</h3></summary>
 
-Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS 2, native tools for Linux and Windows, and isolated packages in virtual machine environments.
+Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts en ROS 1 y ROS 2, con soporte nativo en Linux y entornos aislados en máquina virtual. Para operar estas herramientas se requiere manejo básico de comandos de Linux y ROS, así como un espacio de trabajo (`catkin_ws`) configurado para los paquetes correspondientes.
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
 
 <details>
-<summary><h4>Desktop Applications</h4></summary>
+<summary><h4>Aplicaciones de Escritorio</h4></summary>
 
-| Tool | Function | Environment | Version | Repository |
+| Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `P_N` | Tool to graph, store, and document nodes and topics with their descriptions. | `Linux` / `Windows` | `v1.0.0` | [View repo →](URL_PAINT_NODE_V1) |
-| *Example* | *Node map `/camera` -> `/detector` with saved technical notes.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_PAINT_NODE_V1)* |
+| `NodEdit` (`N_E`) | Editor visual para inspeccionar, manipular y modificar scripts de Python orientados a nodos ROS 1. | `Linux` | `v1.0.0` | [Ver repo →](URL_NODEDIT_V1) |
+| *Ejemplo* | *Ajuste visual de parámetros, tópicos y estructura base en un nodo de ROS 1.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_NODEDIT_V1)* |
 
-| Tool | Function | Environment | Version | Repository |
+| Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `N_E` |Tool to view, manipulate, and edit Python scripts in a ROS 1 environment.| `Linux` | `v1.0.0` | [View repo →](URL_NODEDIT_V1) |
-| *Example* | *Visual editing of parameters and topics in a base node.* | *`Linux`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_NODEDIT_V1)* |
+| `CRH` | Aplicación de apoyo para gestión y control en flujos de trabajo de robótica. | `Linux` | `v1.0.0` | [Ver repo →](URL_CRH_V1) |
+| *Ejemplo* | *Ejecución y supervisión de tareas/parámetros dentro del entorno de robótica.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_CRH_V1)* |
 
 </details>
 
@@ -63,33 +74,33 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 
 ##### SCRIPTS
 
-| Scripts | Description | Package / Environment | Version | Repository |
+| Script | Descripción | Paquete / Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `sgeometry_extractor.py` | Main node function inside the package. | `Linux` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS1_1_V1) |
-| *Example* | *Periodic publication of test data to a ROS 1 topic.* | *`Linux`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_1_V1)* |
-| `vsion_a.py` | Main node function inside the package. | `Linux` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS1_1_V1) |
-| *Example* | *Periodic publication of test data to a ROS 1 topic.* | *`Linux`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_1_V1)* |
+| `sgeometry_extractor.py` | Nodo principal encargado de extraer y procesar información geométrica dentro del paquete. | `Linux` | `v1.0.0` | [Ver repo →](URL_SCRIPT_ROS1_1_V1) |
+| *Ejemplo* | *Publicación periódica de datos geométricos de prueba en un tópico de ROS 1.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_SCRIPT_ROS1_1_V1)* |
+| `vsion_a.py` | Nodo orientado a tareas de visión y procesamiento de datos dentro del paquete. | `Linux` | `v1.0.0` | [Ver repo →](URL_SCRIPT_ROS1_2_V1) |
+| *Ejemplo* | *Publicación periódica de datos de prueba en un tópico de ROS 1.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_SCRIPT_ROS1_2_V1)* |
 
-##### PACKAGES
+##### PAQUETES
 
-| Package | Description | Package / Environment | Version | Repository |
+| Paquete | Descripción | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `sgeometry_extractor.py` | *(Description pending)* | `mi_paquete_ros1` · `Linux` / `VM` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS1_1_V2) |
-| *Example* | *(Example pending)* | *`mi_paquete_ros1` · `Linux` / `VM`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_1_V2)* |
+| `mi_paquete_ros1` | Paquete base de ROS 1 con nodos y recursos de prueba. | `Linux` / `VM` | `v1.0.0` | [Ver repo →](URL_PAQUETE_ROS1_1_V1) |
+| *Ejemplo* | *Ejecución del paquete en entorno nativo Linux o máquina virtual.* | *`Linux` / `VM`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PAQUETE_ROS1_1_V1)* |
 
-| Package | Description | Package / Environment | Version | Repository |
+| Paquete | Descripción | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `vsion_a.py` | *(Description pending)* | `mi_paquete_ros1` · `VM` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS1_2_V1) |
-| *Example* | *(Example pending)* | *`mi_paquete_ros1` · `VM`* | *`v1.0.0`* | *[View example →](URL_EJEMPLO_SCRIPT_ROS1_2_V1)* |
+| `mi_paquete_ros1_vm` | Paquete de ROS 1 configurado para pruebas aisladas en máquina virtual. | `VM` | `v1.0.0` | [Ver repo →](URL_PAQUETE_ROS1_2_V1) |
+| *Ejemplo* | *Despliegue aislado en máquina virtual sin alterar el sistema anfitrión.* | *`VM`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PAQUETE_ROS1_2_V1)* |
 
 </details>
 
 <details>
 <summary><h4>B. ROS 2</h4></summary>
 
-| Component | Description | Package / Environment | Version | Repository |
+| Componente | Descripción | Paquete / Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `nodo_ros2_ejemplo.py` | *(Description pending)* | `mi_paquete_ros2` · `Linux` / `VM` | `v1.0.0` | [View repo →](URL_SCRIPT_ROS2_V1) |
+| `nodo_ros2_ejemplo.py` | Nodo de referencia para pruebas y arquitectura básica en ROS 2. | `mi_paquete_ros2` · `Linux` / `VM` | `v1.0.0` | [Ver repo →](URL_SCRIPT_ROS2_V1) |
 
 </details>
 
@@ -100,65 +111,65 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 <details>
 <summary><h3>03. DOMÓTICA</h3></summary>
 
-*(Content in progress)*
+*(Contenido en desarrollo)*
 
 </details>
 
 ---
 
 <details>
-<summary><h3>04. AUTOMATION</h3></summary>
+<summary><h3>04. AUTOMATIZACIÓN</h3></summary>
 
-*(Content in progress)*
-
-</details>
-
----
-
-<details>
-<summary><h3>05. ELECTRONICS</h3></summary>
-
-*(Content in progress)*
+*(Contenido en desarrollo)*
 
 </details>
 
 ---
 
 <details>
-<summary><h3>06. DATA AND ANALYTICS</h3></summary>
+<summary><h3>05. ELECTRÓNICA</h3></summary>
 
-*(Content in progress)*
+*(Contenido en desarrollo)*
 
 </details>
 
 ---
 
 <details>
-<summary><h3>07. ARTIFICIAL INTELLIGENCE</h3></summary>
+<summary><h3>06. DATOS Y ANALÍTICA</h3></summary>
 
-*(Content in progress)*
+*(Contenido en desarrollo)*
 
 </details>
 
 ---
 
-## Development Philosophy
+<details>
+<summary><h3>07. INTELIGENCIA ARTIFICIAL</h3></summary>
 
-- **Engineering** — Structured solutions to real-world problems.
-- **Innovation** — Exploration of new technologies.
-- **Experimentation** — Continuous learning and research.
-- **Independence** — Autonomous projects and architectures.
-- **Integration** — Connecting ideas across disciplines.
+*(Contenido en desarrollo)*
+
+</details>
 
 ---
 
-## Explore the Ecosystem
+## Filosofía de Desarrollo
 
-Each project has its own repository, documentation, and development history.
+- **Ingeniería** — Soluciones estructuradas a problemas reales.
+- **Innovación** — Exploración de nuevas tecnologías.
+- **Experimentación** — Aprendizaje e investigación continuos.
+- **Independencia** — Proyectos y arquitecturas autónomas.
+- **Integración** — Conexión de ideas entre distintas disciplinas.
+
+---
+
+## Explora el Ecosistema
+
+Cada proyecto cuenta con su propio repositorio, documentación e historial de desarrollo.
 
 <p align="center">
   <a href="https://github.com/Zavomeda?tab=repositories">
-    <strong>EXPLORE ALL REPOSITORIES →</strong>
+    <strong>EXPLORAR TODOS LOS REPOSITORIOS →</strong>
   </a>
 </p>
 
@@ -166,6 +177,6 @@ Each project has its own repository, documentation, and development history.
 
 <p align="center">
   <strong>ZAVOMEDA</strong><br>
-  Independent Technology Ecosystem<br><br>
+  Ecosistema Tecnológico Independiente<br><br>
   © 2026 Zavomeda
 </p>
