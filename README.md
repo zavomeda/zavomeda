@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/GitHub-Repositories-090d0b?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=111815&color=16a34a" alt="Repositories">
   </a>
   <a href="#technology-ecosystem">
-    <img src="https://img.shields.io/badge/Technologies-06_Ecosystems-090d0b?style=for-the-badge&labelColor=111815&color=22c55e" alt="Technologies">
+    <img src="https://img.shields.io/badge/Technologies-07_Ecosystems-090d0b?style=for-the-badge&labelColor=111815&color=22c55e" alt="Technologies">
   </a>
 </p>
 
@@ -29,9 +29,15 @@ A space where ideas become projects through software, electronics, robotics, aut
 ---
 
 ## Technology Ecosystem
+<details>
+<summary><h3>01. SOFTWARE </h3></summary>
+
+native tools for Linux and Windows
+
+</details>
 
 <details>
-<summary><h3>01. Robotics</h3></summary>
+<summary><h3>02. ROBOTICS</h3></summary>
 
 Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS 2, native tools for Linux and Windows, and isolated packages in virtual machine environments.
 
@@ -92,7 +98,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 ---
 
 <details>
-<summary><h3>02. Home Automation</h3></summary>
+<summary><h3>03. DOMÓTICA</h3></summary>
 
 *(Content in progress)*
 
@@ -101,7 +107,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 ---
 
 <details>
-<summary><h3>03. Automation</h3></summary>
+<summary><h3>04. AUTOMATION</h3></summary>
 
 *(Content in progress)*
 
@@ -110,7 +116,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 ---
 
 <details>
-<summary><h3>04. Electronics</h3></summary>
+<summary><h3>05. ELECTRONICS</h3></summary>
 
 *(Content in progress)*
 
@@ -119,7 +125,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 ---
 
 <details>
-<summary><h3>05. Data and Analytics</h3></summary>
+<summary><h3>06. DATA AND ANALYTICS</h3></summary>
 
 *(Content in progress)*
 
@@ -128,7 +134,7 @@ Robotic systems, simulation, control, applications, and scripts in ROS 1 and ROS
 ---
 
 <details>
-<summary><h3>06. Artificial Intelligence</h3></summary>
+<summary><h3>07. ARTIFICIAL INTELLIGENCE</h3></summary>
 
 *(Content in progress)*
 
