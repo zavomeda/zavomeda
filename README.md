@@ -37,7 +37,7 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `PyLanz` | Lanzador para ejecutar y gestionar aplicaciones de forma nativa. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →]([URL_PYLANZ_V1](https://github.com/zavomeda/pylanz)) |
+| `PyLanz` | Lanzador para ejecutar y gestionar aplicaciones de forma nativa. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/pylanz) |
 | *Ejemplo* | *Inicio rápido de herramientas y scripts locales desde un punto centralizado.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PYLANZ_V1)* |
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
