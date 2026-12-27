@@ -43,7 +43,7 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
 | `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_ARKINODEZ_V1) |
-| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_ARKINODEZ_V1)* |
+| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](https://github.com/zavomeda/arkinodez)* |
 
 </details>
 
