@@ -37,13 +37,13 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `PyLanz` | Lanzador para ejecutar y gestionar aplicaciones de forma nativa. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/pylanz) |
-| *Ejemplo* | *Inicio rápido de herramientas y scripts locales desde un punto centralizado.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PYLANZ_V1)* |
+| `PyLanz` | Crea lanzadores y accesos directos en el escritorio para aplicaciones Python, con nombre e icono propios y vista previa antes de generarlos. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/pylanz) |
+| *Ejemplo* | *Seleccionar `app.py`, asignarle un nombre y un icono, y abrirla desde el escritorio sin usar la terminal.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PYLANZ_V1)* |
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `PaintNode` (`P_N`) | Utilidad transversal para graficar, organizar y documentar nodos, flujos y tópicos con notas técnicas. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_PAINT_NODE_V1) |
-| *Ejemplo* | *Diagrama de flujo `/camera` -> `/detector` con documentación técnica asociada.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PAINT_NODE_V1)* |
+| `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_ARKINODEZ_V1) |
+| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_ARKINODEZ_V1)* |
 
 </details>
 
@@ -53,9 +53,24 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts en ROS 1 y ROS 2, con soporte nativo en Linux y entornos aislados en máquina virtual. Para operar estas herramientas se requiere manejo básico de comandos de Linux y ROS, así como un espacio de trabajo (`catkin_ws`) configurado para los paquetes correspondientes.
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
+<details>
+<summary>Comandos básicos Linux</h4></summary>
+  
+</details>
 
 <details>
-<summary><h4>Aplicaciones de Escritorio</h4></summary>
+<summary>Comandos básicos ROS</h4></summary>
+  
+</details>
+
+
+<details>
+<summary><h4>Herramientas utiles para ROS </h4></summary>
+
+| Herramienta | Función | Entorno | Versión | Repositorio |
+| :--- | :--- | :--- | :--- | :--- |
+| `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](URL_ARKINODEZ_V1) |
+| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_ARKINODEZ_V1)* |
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
