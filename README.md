@@ -54,18 +54,18 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
 <details>
-<summary>Comandos básicos Linux</h4></summary>
+<summary>A. COMANDOS BÁSICOS LINUX</h4></summary>
   
 </details>
 
 <details>
-<summary>Comandos básicos ROS</h4></summary>
+<summary>B. COMANDOS BÁSICOS LINUX</h4></summary>
   
 </details>
 
 
 <details>
-<summary><h4>Herramientas utiles para ROS </h4></summary>
+<summary><h4>C. HERRAMIENTAS CREADAS (ÚTILES PARA ROS)</h4></summary>
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
@@ -85,7 +85,7 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 </details>
 
 <details>
-<summary><h4>A. ROS 1</h4></summary>
+<summary><h4>D. ROS 1</h4></summary>
 
 ##### SCRIPTS
 
@@ -111,7 +111,7 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 </details>
 
 <details>
-<summary><h4>B. ROS 2</h4></summary>
+<summary><h4>E. ROS 2</h4></summary>
 
 | Componente | Descripción | Paquete / Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
