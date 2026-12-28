@@ -64,16 +64,16 @@
 
     <!-- Lluvia digital sutil -->
     <g font-family="monospace" font-size="8" fill="#00ff41" opacity="0.24">
-      <text x="52" y="-8">Z 1 0 1 0 1
+      <text x="52" y="-8">Z
         <animate attributeName="y" values="-16;58" dur="5.2s" repeatCount="indefinite"/>
       </text>
-      <text x="180" y="-20">0 1 Z 0 1
+      <text x="180" y="-20">Z
         <animate attributeName="y" values="-28;58" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
       </text>
-      <text x="704" y="-12">1 Z 0 1 0
+      <text x="704" y="-12">Z
         <animate attributeName="y" values="-20;58" dur="5.8s" begin="-1.4s" repeatCount="indefinite"/>
       </text>
-      <text x="846" y="-18">Z 0 1 Z
+      <text x="846" y="-18">Z
         <animate attributeName="y" values="-26;58" dur="6.1s" begin="-3s" repeatCount="indefinite"/>
       </text>
     </g>
