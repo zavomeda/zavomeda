@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/portada.jpeg" width="100%" alt="Ecosistema Tecnológico Zavomeda">
+  <img src="assets/banners/z1_portada.svg" width="100%" alt="Ecosistema Tecnológico Zavomeda">
 </p>
 
-<h1 align="center">ZAVOMEDA</h1>
+<h1 align="center">ZAVÓMEDA</h1>
 
 <p align="center">
   <strong>ECOSISTEMA TECNOLÓGICO INDEPENDIENTE</strong><br>
@@ -20,9 +20,9 @@
 
 ---
 
-## Acerca de Zavomeda
+## Acerca de Zavómeda
 
-**Zavomeda** es un ecosistema tecnológico independiente enfocado en la investigación, la ingeniería y el desarrollo de soluciones tecnológicas.
+**Zavómeda** es un ecosistema tecnológico independiente enfocado en la investigación, la ingeniería y el desarrollo de soluciones tecnológicas.
 
 Un espacio donde las ideas se convierten en proyectos mediante software, electrónica, robótica, automatización e innovación.
 
@@ -182,7 +182,7 @@ Cada proyecto cuenta con su propio repositorio, documentación e historial de de
 ---
 
 <p align="center">
-  <strong>ZAVOMEDA</strong><br>
+  <strong>ZAVÓMEDA</strong><br>
   Ecosistema Tecnológico Independiente<br><br>
-  © 2026 Zavomeda
+  © 2026 Zavómeda
 </p>
