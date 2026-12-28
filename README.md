@@ -54,18 +54,19 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
 <details>
-<summary>A. COMANDOS BÁSICOS LINUX</h4></summary>
+<summary>1. COMANDOS BÁSICOS LINUX</h4></summary>
   
 </details>
 
 <details>
-<summary>B. COMANDOS BÁSICOS LINUX</h4></summary>
+<summary>2. COMANDOS BÁSICOS ROS</h4></summary>
   
 </details>
 
-
 <details>
-<summary><h4>C. HERRAMIENTAS CREADAS (ÚTILES PARA ROS)</h4></summary>
+<summary><h4>A. ROS 1</h4></summary>
+  
+##### HERRAMIENTAS CREADAS (ÚTILES PARA ROS)
 
 | Herramienta | Función | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
@@ -76,16 +77,6 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 | :--- | :--- | :--- | :--- | :--- |
 | `NodEdit` (`N_E`) | Editor visual para inspeccionar, manipular y modificar scripts de Python orientados a nodos ROS 1. | `Linux` | `v1.0.0` | [Ver repo →](URL_NODEDIT_V1) |
 | *Ejemplo* | *Ajuste visual de parámetros, tópicos y estructura base en un nodo de ROS 1.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_NODEDIT_V1)* |
-
-| Herramienta | Función | Entorno | Versión | Repositorio |
-| :--- | :--- | :--- | :--- | :--- |
-| `CRH` | Aplicación de apoyo para gestión y control en flujos de trabajo de robótica. | `Linux` | `v1.0.0` | [Ver repo →](URL_CRH_V1) |
-| *Ejemplo* | *Ejecución y supervisión de tareas/parámetros dentro del entorno de robótica.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_CRH_V1)* |
-
-</details>
-
-<details>
-<summary><h4>D. ROS 1</h4></summary>
 
 ##### SCRIPTS
 
@@ -111,7 +102,7 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 </details>
 
 <details>
-<summary><h4>E. ROS 2</h4></summary>
+<summary><h4>B. ROS 2</h4></summary>
 
 | Componente | Descripción | Paquete / Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
