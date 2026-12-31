@@ -40,10 +40,13 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 | `PyLanz` | Crea lanzadores y accesos directos en el escritorio para aplicaciones Python, con nombre e icono propios y vista previa antes de generarlos. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/pylanz) |
 | *Ejemplo* | *Seleccionar `app.py`, asignarle un nombre y un icono, y abrirla desde el escritorio sin usar la terminal.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_PYLANZ_V1)* |
 
-| Herramienta | Función | Entorno | Versión | Repositorio |
+| Logo | Herramienta | Función | Entorno | Versión | Descarga | Repositorio |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/zavomeda/arkinodez/refs/heads/main/assets/icons/logo1.jpeg" alt="Arkínodez" width="48"> | `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Descargar →](https://github.com/zavomeda/arkinodez/tree/main#descargas) | [Ver repo →](https://github.com/zavomeda/arkinodez) |
+
+| Herramienta | Ejemplo | Entorno | Versión | Repositorio |
 | :--- | :--- | :--- | :--- | :--- |
-| `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/arkinodez) |
-| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_ARKINODEZ_V1)* |
+| `Arkínodez` | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](https://github.com/zavomeda/arkinodez/blob/main/assets/screenshots/scr1.png)* |
 
 </details>
 
@@ -65,18 +68,14 @@ Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts 
 
 <details>
 <summary><h4>A. ROS 1</h4></summary>
+
+> **Nota:** Las herramientas de esta sección se conservan con fines de investigación, docencia y prototipado rápido. ROS 1 dejó de tener soporte oficial el 31 de mayo de 2025, al finalizar el ciclo de ROS Noetic, por lo que ya no recibe actualizaciones ni parches de seguridad. No se recomienda para nuevos despliegues en producción; para proyectos nuevos, utiliza ROS 2 y, en los existentes, planifica la migración.
   
-##### HERRAMIENTAS CREADAS (ÚTILES PARA ROS)
+##### HERRAMIENTAS (ÚTILES PARA ROS)
 
-| Herramienta | Función | Entorno | Versión | Repositorio |
-| :--- | :--- | :--- | :--- | :--- |
-| `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Ver repo →](https://github.com/zavomeda/arkinodez) |
-| *Ejemplo* | *Diagrama del flujo entre los nodos `/camera` y `/detector`, con el tópico que los conecta y sus notas técnicas.* | *`Linux` / `Windows`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_ARKINODEZ_V1)* |
-
-| Herramienta | Función | Entorno | Versión | Repositorio |
-| :--- | :--- | :--- | :--- | :--- |
-| `NodEdit` (`N_E`) | Editor visual para inspeccionar, manipular y modificar scripts de Python orientados a nodos ROS 1. | `Linux` | `v1.0.0` | [Ver repo →](URL_NODEDIT_V1) |
-| *Ejemplo* | *Ajuste visual de parámetros, tópicos y estructura base en un nodo de ROS 1.* | *`Linux`* | *`v1.0.0`* | *[Ver ejemplo →](URL_EJEMPLO_NODEDIT_V1)* |
+| Logo | Herramienta | Función | Entorno | Versión | Descarga | Repositorio |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/zavomeda/arkinodez/refs/heads/main/assets/icons/logo1.jpeg" alt="Arkínodez" width="48"> | `Arkínodez` | Editor visual para construir, organizar, guardar y documentar arquitecturas de nodos ROS y el flujo de sus tópicos con claridad. | `Linux` / `Windows` | `v1.0.0` | [Descargar →](https://github.com/zavomeda/arkinodez/tree/main#descargas) | [Ver repo →](https://github.com/zavomeda/arkinodez) |
 
 ##### SCRIPTS
 
