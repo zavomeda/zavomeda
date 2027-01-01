@@ -56,20 +56,24 @@ Herramientas y aplicaciones de escritorio para Linux y Windows. Las soluciones q
 Sistemas robóticos, simulación, control, aplicaciones de escritorio y scripts en ROS 1 y ROS 2, con soporte nativo en Linux y entornos aislados en máquina virtual. Para operar estas herramientas se requiere manejo básico de comandos de Linux y ROS, así como un espacio de trabajo (`catkin_ws`) configurado para los paquetes correspondientes.
 
 `ROS 1` · `ROS 2` · `Python` · `C++` · `Gazebo` · `RViz` · `Linux` · `Windows` · `VM`
-<details>
-<summary>1. COMANDOS BÁSICOS LINUX</h4></summary>
-  
-</details>
 
-<details>
-<summary>2. COMANDOS BÁSICOS ROS</h4></summary>
-  
-</details>
 
 <details>
 <summary><h4>A. ROS 1</h4></summary>
 
 > **Nota:** Las herramientas de esta sección se conservan con fines de investigación, docencia y prototipado rápido. ROS 1 dejó de tener soporte oficial el 31 de mayo de 2025, al finalizar el ciclo de ROS Noetic, por lo que ya no recibe actualizaciones ni parches de seguridad. No se recomienda para nuevos despliegues en producción; para proyectos nuevos, utiliza ROS 2 y, en los existentes, planifica la migración.
+
+
+##### COMANDOS
+<details>
+<summary>1. COMANDOS LINUX</h4></summary>
+  
+</details>
+
+<details>
+<summary>2. COMANDOS ROS</h4></summary>
+  
+</details>
   
 ##### HERRAMIENTAS (ÚTILES PARA ROS)
 
